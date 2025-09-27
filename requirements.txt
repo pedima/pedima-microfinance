@@ -1,0 +1,7 @@
+streamlit
+pandas
+plotly
+twilio
+africastalking
+nexmo
+requests
